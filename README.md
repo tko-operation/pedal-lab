@@ -4,6 +4,13 @@ Pedal Lab is a web effects laboratory: **51 drive / distortion / fuzz / saturati
 
 The complete DSP runs in a real-time `AudioWorkletProcessor` (plain JS, deterministic, pre-allocated, no allocations in `process()`). The UI is a Next.js app and deploys to Vercel.
 
+## Live
+
+- Live app: **https://pedal-lab-omega.vercel.app**
+- Source: **https://github.com/tko-operation/pedal-lab**
+
+Press **▶ Demo groove**, then open the **Modulation** tab to try LFO 1/2, the two Step Morphose editors (including **Expand overlapped editor**) and the routing matrix.
+
 ## Quick start
 
 ```bash
