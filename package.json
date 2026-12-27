@@ -1,0 +1,24 @@
+{
+  "name": "pedal-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pedal Lab — anchor pedal & modulation laboratory (web / AudioWorklet edition)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:dsp": "node tests/dsp-test.mjs public/worklet/pedal-worklet.js"
+  },
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.0"
+  }
+}
